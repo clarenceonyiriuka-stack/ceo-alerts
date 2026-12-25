@@ -1,0 +1,14 @@
+name: C.E.O. alert
+on:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  alert:
+    name: "test from the server, 10:45am ET"
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: |
+          echo "This fails on purpose, so GitHub emails it."
+          exit 1
